@@ -3,11 +3,13 @@
 from __future__ import annotations
 
 import json
+import re
 from pathlib import Path
 
 from capture import access, pack, trace
 from design import ORDER, checked, phases
 from guard import require
+from tracecodec import encode
 
 TIMING = ("prompt_tokens", "output_tokens", "start_s", "first_s", "end_s", "generated")
 
@@ -37,7 +39,18 @@ def telemetry(tag):
     require(all(kind in ("gpu", "poll", "cache") for _, kind, _ in rows), "incomplete start")
     if tag in ("primaryd", "primaryp"):
         label = "baseline" if tag == "primaryd" else "plan"
-        header["http"] = access(Path(f"ab.{label}.0.log"))
+        log = Path(f"ab.{label}.0.log")
+        header["http"] = access(log)
+    else:
+        log = Path(f"{tag}.log")
+    if tag not in ("pilot", "training"):
+        # Only numeric evidence from the launch. Do not export arbitrary log text.
+        text = log.read_text(encoding="utf8", errors="ignore")
+        header["engine"] = dict(
+            uva="UVAOffloader" in text,
+            amounts=re.findall(r"Total CPU offloaded parameters: ([0-9.]+)", text),
+            cache_tokens=re.findall(r"GPU KV cache size: ([0-9,]+) tokens", text),
+        )
     return dict(tag=tag, **header, samples=rows)
 
 
@@ -47,7 +60,7 @@ def export():
     for pair, order in enumerate(ORDER, 1):
         for index, arm in enumerate(order, 1):
             tag = "primary" + arm.lower() if pair == 1 else f"pair{pair:02d}{index}"
-            traces.append(telemetry(tag))
+            traces.append(encode(telemetry(tag)))
             if pair == 1:
                 continue  # ab.json stays exactly as written by the CLI
             rows = lines(Path(tag + ".jsonl"))

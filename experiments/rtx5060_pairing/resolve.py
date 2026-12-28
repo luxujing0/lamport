@@ -32,6 +32,7 @@ FIELDS = {
 def resolve(argv):
     import vllm
     from vllm.entrypoints.common.cli_args import make_arg_parser
+    from vllm.model_executor.offloader.base import create_offloader
     from vllm.usage.usage_lib import UsageContext
     from vllm.utils.argparse_utils import FlexibleArgumentParser
 
@@ -41,7 +42,16 @@ def resolve(argv):
         usage_context=UsageContext.OPENAI_API_SERVER
     )
     selected = {k: {n: getattr(getattr(cfg, k), n) for n in names} for k, names in FIELDS.items()}
-    return dict(version=version("vllm"), module=vllm.__version__, argv=argv, **selected)
+    loader = create_offloader(cfg.offload_config)
+    placement = dict(
+        kind=type(loader).__name__,
+        budget=getattr(loader, "cpu_offload_max_bytes", 0),
+        mapped=getattr(loader, "uva_offloading", False),
+        pinned=getattr(loader, "pin_memory", False),
+    )
+    return dict(
+        version=version("vllm"), module=vllm.__version__, argv=argv, offload=placement, **selected
+    )
 
 
 if __name__ == "__main__":

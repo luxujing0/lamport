@@ -7,7 +7,7 @@ import math
 from datetime import datetime
 from statistics import fmean, median
 
-from counters import FINISH, TIMES, TOTALS, delta
+from counters import FINISH, STEPS, TIMES, TOTALS, delta
 from design import BLOCK, POOL, checked
 from guard import require, safe, start_ready
 
@@ -66,6 +66,8 @@ def server(before, after, cell):
         generated=expected[2],
         finished={key: counts.get(key) for key in FINISH},
         preemptions=counts.get(TOTALS[3]),
+        step_reports=counts.get(STEPS[0]),
+        step_tokens=counts.get(STEPS[1]),
         hits=counts.get(TOTALS[4]),
         means=means,
         unavailable_or_mismatched=gaps,

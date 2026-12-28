@@ -36,8 +36,8 @@ def order():
 def capture():
     before = cool()
     import torch
-    import vllm._C  # noqa: F401
     from vllm.model_executor.offloader.uva import UVAOffloader
+    from vllm.platforms import current_platform
     from vllm.utils.torch_utils import get_accelerator_view_from_cpu_tensor
 
     def watch():
@@ -50,6 +50,7 @@ def capture():
             os._exit(90)
 
     Thread(target=watch, daemon=True).start()
+    current_platform.import_kernels()
     require(torch.cuda.device_count() == 1, "one GPU")
     offloader = UVAOffloader(int(0.82 * 2**30))
     require(offloader.pin_memory and offloader.uva_offloading, "UVA not enabled")

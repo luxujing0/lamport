@@ -1,0 +1,17 @@
+{
+  "clients": 30,
+  "offload": {
+    "slots": 30,
+    "tpot_s": 0.1080977122844346,
+    "throughput_tok_s": 277.5266873461837,
+    "offloaded_weight_bytes": 880932864.0
+  },
+  "resident": {
+    "slots": 14,
+    "tpot_s": 0.06605538519143167,
+    "throughput_tok_s": 211.94335570714378,
+    "offloaded_weight_bytes": 0.0
+  },
+  "chosen": "offload",
+  "compared_on": "throughput"
+}

@@ -1,0 +1,253 @@
+{
+  "bytes_per_block": 1835008,
+  "mixes": {
+    "mix-together-30": {
+      "inputs": {
+        "schema": "workload-v1",
+        "concurrency": 30,
+        "source": "assumed",
+        "requests": [
+          [
+            256,
+            32
+          ],
+          [
+            1792,
+            224
+          ]
+        ]
+      },
+      "demand": {
+        "continuous_tokens": 1700.0,
+        "mean_batch_blocks": 3200.625,
+        "usable_blocks": 1754,
+        "overflow_probability": 0.9999999992318755
+      },
+      "lamport": {
+        "concurrency": 30,
+        "file_sha256": "12a9dea6a64895180fb75f0c5f2e50f5d5c54a98de8f2a902f6165dd18183f44",
+        "mean_context": 1687.4666666666667
+      },
+      "args": [
+        "--tensor-parallel-size",
+        "1",
+        "--max-num-seqs",
+        "30",
+        "--max-model-len",
+        "2048",
+        "--dtype",
+        "bfloat16",
+        "--kv-cache-dtype",
+        "bfloat16",
+        "--cpu-offload-gb",
+        "0.82"
+      ]
+    },
+    "mix-apart-30": {
+      "inputs": {
+        "schema": "workload-v1",
+        "concurrency": 30,
+        "source": "assumed",
+        "requests": [
+          [
+            256,
+            224
+          ],
+          [
+            1792,
+            32
+          ]
+        ]
+      },
+      "demand": {
+        "continuous_tokens": 548.0,
+        "mean_batch_blocks": 1040.625,
+        "usable_blocks": 1754,
+        "overflow_probability": 0.00013544032912425583
+      },
+      "lamport": {
+        "concurrency": 30,
+        "file_sha256": "3433758d26eaa1a3c1b521e22fdf6a30495fc59ccaaf52c255eedb4fdb845f4c",
+        "mean_context": 558.9333333333333
+      },
+      "args": [
+        "--tensor-parallel-size",
+        "1",
+        "--max-num-seqs",
+        "30",
+        "--max-model-len",
+        "2048",
+        "--dtype",
+        "bfloat16",
+        "--kv-cache-dtype",
+        "bfloat16"
+      ]
+    },
+    "mix-independent-30": {
+      "inputs": {
+        "schema": "workload-v1",
+        "concurrency": 30,
+        "source": "assumed",
+        "prompt_tokens": {
+          "samples": [
+            256,
+            1792
+          ]
+        },
+        "output_tokens": {
+          "samples": [
+            32,
+            224
+          ]
+        }
+      },
+      "demand": {
+        "continuous_tokens": 1124.0,
+        "mean_batch_blocks": 2120.625,
+        "usable_blocks": 1754,
+        "overflow_probability": 0.9110669470865796
+      },
+      "lamport": {
+        "concurrency": 30,
+        "file_sha256": "9c444d228162f4ab4237c840cf392a389ed9eaea53f8b497eefe4ee0698240ce",
+        "mean_context": 1124.3333333333333
+      },
+      "args": [
+        "--tensor-parallel-size",
+        "1",
+        "--max-num-seqs",
+        "30",
+        "--max-model-len",
+        "2048",
+        "--dtype",
+        "bfloat16",
+        "--kv-cache-dtype",
+        "bfloat16",
+        "--cpu-offload-gb",
+        "0.82"
+      ]
+    },
+    "mix-together-8": {
+      "inputs": {
+        "schema": "workload-v1",
+        "concurrency": 8,
+        "source": "assumed",
+        "requests": [
+          [
+            256,
+            32
+          ],
+          [
+            1792,
+            224
+          ]
+        ]
+      },
+      "demand": {
+        "continuous_tokens": 1700.0,
+        "mean_batch_blocks": 853.5,
+        "usable_blocks": 1754,
+        "overflow_probability": 0.0
+      },
+      "lamport": {
+        "concurrency": 8,
+        "file_sha256": "57e2cffe5466bfe07f599722782901d0044c7f19c1c025b2529422fbfa175f19",
+        "mean_context": 1699.0
+      },
+      "args": [
+        "--tensor-parallel-size",
+        "1",
+        "--max-num-seqs",
+        "8",
+        "--max-model-len",
+        "2048",
+        "--dtype",
+        "bfloat16",
+        "--kv-cache-dtype",
+        "bfloat16"
+      ]
+    },
+    "mix-apart-8": {
+      "inputs": {
+        "schema": "workload-v1",
+        "concurrency": 8,
+        "source": "assumed",
+        "requests": [
+          [
+            256,
+            224
+          ],
+          [
+            1792,
+            32
+          ]
+        ]
+      },
+      "demand": {
+        "continuous_tokens": 548.0,
+        "mean_batch_blocks": 277.5,
+        "usable_blocks": 1754,
+        "overflow_probability": 0.0
+      },
+      "lamport": {
+        "concurrency": 8,
+        "file_sha256": "7c451921a9602f2423946a4e145208667481b8037ce30b31ffb192fcac2c66e2",
+        "mean_context": 547.0
+      },
+      "args": [
+        "--tensor-parallel-size",
+        "1",
+        "--max-num-seqs",
+        "8",
+        "--max-model-len",
+        "2048",
+        "--dtype",
+        "bfloat16",
+        "--kv-cache-dtype",
+        "bfloat16"
+      ]
+    },
+    "mix-independent-8": {
+      "inputs": {
+        "schema": "workload-v1",
+        "concurrency": 8,
+        "source": "assumed",
+        "prompt_tokens": {
+          "samples": [
+            256,
+            1792
+          ]
+        },
+        "output_tokens": {
+          "samples": [
+            32,
+            224
+          ]
+        }
+      },
+      "demand": {
+        "continuous_tokens": 1124.0,
+        "mean_batch_blocks": 565.5,
+        "usable_blocks": 1754,
+        "overflow_probability": 0.0
+      },
+      "lamport": {
+        "concurrency": 8,
+        "file_sha256": "fce96db6afa0d56b181a7a19e76c4f68e6700c63214499ccec741307a45a8d51",
+        "mean_context": 1124.5
+      },
+      "args": [
+        "--tensor-parallel-size",
+        "1",
+        "--max-num-seqs",
+        "8",
+        "--max-model-len",
+        "2048",
+        "--dtype",
+        "bfloat16",
+        "--kv-cache-dtype",
+        "bfloat16"
+      ]
+    }
+  }
+}

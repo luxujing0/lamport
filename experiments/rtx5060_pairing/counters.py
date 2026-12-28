@@ -20,7 +20,13 @@ TIMES = (
     "request_decode_time_seconds", "request_prefill_kv_computed_tokens",
 )  # fmt: skip
 FINISH = ("finish_length", "finish_stop", "finish_abort", "finish_error", "finish_repetition")
-COUNTERS = TOTALS + FINISH + tuple(name + suffix for name in TIMES for suffix in ("_count", "_sum"))
+STEPS = ("iteration_tokens_total_count", "iteration_tokens_total_sum")
+COUNTERS = (
+    TOTALS
+    + FINISH
+    + STEPS
+    + tuple(name + suffix for name in TIMES for suffix in ("_count", "_sum"))
+)
 CACHE = (
     "block_size", "num_gpu_blocks", "cache_dtype", "enable_prefix_caching",
     "kv_cache_memory_bytes", "gpu_memory_utilization", "num_gpu_blocks_override",

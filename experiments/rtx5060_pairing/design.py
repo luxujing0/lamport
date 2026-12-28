@@ -84,16 +84,38 @@ def commands(launch, exe):
     return cmd
 
 
-def resident(decision, launches, settings):
-    """Fail before a scored start if calibration changed the intervention."""
-    require(decision and decision["chosen"] == "resident", "inspect offload before serving")
-    cap = decision["resident"]["slots"]
-    require(decision["clients"] == FIXED.clients and 0 < cap < FIXED.clients, "admission policy")
+def checked_policy(decision, launches, settings):
+    """Accept only the registered resident choice or the reviewed offload alternative."""
+    require(decision and decision["clients"] == FIXED.clients, "admission policy")
+    choice = decision["chosen"]
+    require(choice in ("resident", "offload") and choice in decision, "unknown plan")
+    cap = decision[choice]["slots"]
     match(bench.baseline_launch(launches["P"]), launches["D"])
     args = list(launches["P"]["args"])
     i = args.index("--max-num-seqs")
     require(args.pop(i + 1) == str(cap), "planner slot limit")
     args.pop(i)
+    if choice == "resident":
+        require(0 < cap < FIXED.clients, "resident cap")
+    else:
+        require(cap == FIXED.clients, "offload slots")
+        size = decision["offload"]["offloaded_weight_bytes"] / 2**30
+        gib = f"{size:.2f}"
+        require(gib == "0.82" and args[-2:] == ["--cpu-offload-gb", gib], "offload budget")
+        del args[-2:]
+        match(
+            settings["P"]["offload"],
+            dict(kind="UVAOffloader", budget=int(float(gib) * 2**30), pinned=True, mapped=True),
+        )
+        match(
+            settings["D"]["offload"],
+            dict(kind="NoopOffloader", budget=0, pinned=False, mapped=False),
+        )
+        d, p = (dict(settings[k]["scheduler_config"]) for k in "DP")
+        require(d.pop("max_num_seqs") >= cap == p.pop("max_num_seqs"), "slot settings")
+        match(d, p)
+        for field in ("model_config", "cache_config", "parallel_config"):
+            match(settings["P"][field], settings["D"][field])
     require(args == launches["D"]["args"], "unexpected additional planner flags")
     for arm, launch in launches.items():
         resolved = settings[arm]

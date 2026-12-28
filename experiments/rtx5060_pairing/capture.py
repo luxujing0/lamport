@@ -25,10 +25,10 @@ from design import (
     PORT,
     URL,
     checked,
+    checked_policy,
     commands,
     match,
     phases,
-    resident,
     training,
 )
 from guard import require
@@ -89,7 +89,9 @@ def launches(source):
     if source == "plan":
         match(serve.load("baseline.vllm.json"), base)
         settings = {k: json.loads(Path(f"settings-{k}.json").read_bytes()) for k in "DP"}
-        resident(json.loads(Path("admission.json").read_bytes()), {"D": base, "P": plan}, settings)
+        checked_policy(
+            json.loads(Path("admission.json").read_bytes()), {"D": base, "P": plan}, settings
+        )
     return {"P": plan, "D": base}
 
 

@@ -1,0 +1,19 @@
+# Public calibration (lamport calibrate public): fitted to published measurements,
+# not to this deployment. See docs/design/public-calibration.md.
+{
+  "schema": "calib-v1",
+  "machine": "rtx5060-laptop-host",
+  "data_sha256": "2b8f4856f1fb0147cea7f4c7eb9ace5aa99777083f65571dc04a2fa2ae486ab8",
+  "environment": "public calibration: vllm (0.34.0+cu132); 12 points from 12 sources",
+  "tier_read_bytes_per_s": {
+    "vram": {
+      "value": 68565394708.048805,
+      "lo": 59714128067.45569,
+      "hi": 78728661099.42743,
+      "n": 12
+    }
+  },
+  "efficiency": {},
+  "alpha_s": {},
+  "beta_bytes_per_s": {}
+}

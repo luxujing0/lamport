@@ -1,0 +1,313 @@
+{
+  "schema": "calib-public-v1",
+  "machine": "rtx5060-laptop-host",
+  "engine": "vllm",
+  "points": 12,
+  "dropped_infeasible": 0,
+  "sources": 12,
+  "estimates": {
+    "bw": {
+      "value": 0.19172695796669315,
+      "lo": 0.1669764780142489,
+      "hi": 0.22014613584091333,
+      "start": 1.0,
+      "identified": true
+    }
+  },
+  "errors": {
+    "in_sample": {
+      "median_abs": 0.15239841843482915,
+      "p90_abs": 0.29832152840191517,
+      "max_abs": 0.3855015862887894,
+      "bias": -0.023259054359548947
+    },
+    "uncalibrated": {
+      "median_abs": 0.7769179365903742,
+      "p90_abs": 0.8205467562278947,
+      "max_abs": 0.8231607138700493,
+      "bias": -0.7769179365903742
+    },
+    "points": [
+      {
+        "id": "pairing-50100",
+        "source": "https://github.com/luxujing0/lamport/blob/f043ab39c5859fc64aecf5753c4aebef03a4e7df/experiments/rtx5060_pairing/training.jsonl#L1",
+        "model": "qwen3-0.6b-base",
+        "metric": "tpot",
+        "published": 0.027037633571427206,
+        "predicted": 0.02071423974663818,
+        "uncalibrated": 0.004820008774400066,
+        "error": -0.23387378958606253,
+        "error_uncalibrated": -0.8217296361507854
+      },
+      {
+        "id": "pairing-50101",
+        "source": "https://github.com/luxujing0/lamport/blob/f043ab39c5859fc64aecf5753c4aebef03a4e7df/experiments/rtx5060_pairing/training.jsonl#L2",
+        "model": "qwen3-0.6b-base",
+        "metric": "tpot",
+        "published": 0.0198492213624325,
+        "predicted": 0.025171967346432428,
+        "uncalibrated": 0.007191659533031554,
+        "error": 0.2681589311142445,
+        "error_uncalibrated": -0.6376855594626598
+      },
+      {
+        "id": "pairing-50102",
+        "source": "https://github.com/luxujing0/lamport/blob/f043ab39c5859fc64aecf5753c4aebef03a4e7df/experiments/rtx5060_pairing/training.jsonl#L3",
+        "model": "qwen3-0.6b-base",
+        "metric": "tpot",
+        "published": 0.04162052908730128,
+        "predicted": 0.045972101735093994,
+        "uncalibrated": 0.017164633130296262,
+        "error": 0.10455351585428097,
+        "error_uncalibrated": -0.5875921448693617
+      },
+      {
+        "id": "pairing-50103",
+        "source": "https://github.com/luxujing0/lamport/blob/f043ab39c5859fc64aecf5753c4aebef03a4e7df/experiments/rtx5060_pairing/training.jsonl#L4",
+        "model": "qwen3-0.6b-base",
+        "metric": "tpot",
+        "published": 0.021784536746031695,
+        "predicted": 0.0204399493002871,
+        "uncalibrated": 0.004440225412448968,
+        "error": -0.06172210414295487,
+        "error_uncalibrated": -0.7961753575844203
+      },
+      {
+        "id": "pairing-50104",
+        "source": "https://github.com/luxujing0/lamport/blob/f043ab39c5859fc64aecf5753c4aebef03a4e7df/experiments/rtx5060_pairing/training.jsonl#L5",
+        "model": "qwen3-0.6b-base",
+        "metric": "tpot",
+        "published": 0.022787538492062477,
+        "predicted": 0.0182989182360735,
+        "uncalibrated": 0.004029732039595101,
+        "error": -0.19697696868630576,
+        "error_uncalibrated": -0.8231607138700493
+      },
+      {
+        "id": "pairing-50105",
+        "source": "https://github.com/luxujing0/lamport/blob/f043ab39c5859fc64aecf5753c4aebef03a4e7df/experiments/rtx5060_pairing/training.jsonl#L6",
+        "model": "qwen3-0.6b-base",
+        "metric": "tpot",
+        "published": 0.02141935499999955,
+        "predicted": 0.02967655032978209,
+        "uncalibrated": 0.009499464356586808,
+        "error": 0.3855015862887894,
+        "error_uncalibrated": -0.5565009144025574
+      },
+      {
+        "id": "pairing-50106",
+        "source": "https://github.com/luxujing0/lamport/blob/f043ab39c5859fc64aecf5753c4aebef03a4e7df/experiments/rtx5060_pairing/training.jsonl#L7",
+        "model": "qwen3-0.6b-base",
+        "metric": "tpot",
+        "published": 0.0331485426587289,
+        "predicted": 0.035357805808113034,
+        "uncalibrated": 0.011634276031512004,
+        "error": 0.06664736884903077,
+        "error_uncalibrated": -0.6490260174847118
+      },
+      {
+        "id": "pairing-50107",
+        "source": "https://github.com/luxujing0/lamport/blob/f043ab39c5859fc64aecf5753c4aebef03a4e7df/experiments/rtx5060_pairing/training.jsonl#L8",
+        "model": "qwen3-0.6b-base",
+        "metric": "tpot",
+        "published": 0.018868454761903714,
+        "predicted": 0.019155330661758948,
+        "uncalibrated": 0.004193929388736648,
+        "error": 0.015203995423856975,
+        "error_uncalibrated": -0.77772798876968
+      },
+      {
+        "id": "pairing-50108",
+        "source": "https://github.com/luxujing0/lamport/blob/f043ab39c5859fc64aecf5753c4aebef03a4e7df/experiments/rtx5060_pairing/training.jsonl#L9",
+        "model": "qwen3-0.6b-base",
+        "metric": "tpot",
+        "published": 0.024154868730158256,
+        "predicted": 0.021662223452938393,
+        "uncalibrated": 0.005408084661768058,
+        "error": -0.10319432099035597,
+        "error_uncalibrated": -0.7761078844110685
+      },
+      {
+        "id": "pairing-50109",
+        "source": "https://github.com/luxujing0/lamport/blob/f043ab39c5859fc64aecf5753c4aebef03a4e7df/experiments/rtx5060_pairing/training.jsonl#L10",
+        "model": "qwen3-0.6b-base",
+        "metric": "tpot",
+        "published": 0.023276299867724465,
+        "predicted": 0.019640763519720543,
+        "uncalibrated": 0.004469169052722122,
+        "error": -0.15619047566254518,
+        "error_uncalibrated": -0.8079948669625454
+      },
+      {
+        "id": "pairing-50110",
+        "source": "https://github.com/luxujing0/lamport/blob/f043ab39c5859fc64aecf5753c4aebef03a4e7df/experiments/rtx5060_pairing/training.jsonl#L11",
+        "model": "qwen3-0.6b-base",
+        "metric": "tpot",
+        "published": 0.020456052777778913,
+        "predicted": 0.02662709011663077,
+        "uncalibrated": 0.007355326226151881,
+        "error": 0.30167292810054525,
+        "error_uncalibrated": -0.6404327703856016
+      },
+      {
+        "id": "pairing-50111",
+        "source": "https://github.com/luxujing0/lamport/blob/f043ab39c5859fc64aecf5753c4aebef03a4e7df/experiments/rtx5060_pairing/training.jsonl#L12",
+        "model": "qwen3-0.6b-base",
+        "metric": "tpot",
+        "published": 0.022123322857142406,
+        "predicted": 0.01883565634953232,
+        "uncalibrated": 0.004205625159649857,
+        "error": -0.14860636120711312,
+        "error_uncalibrated": -0.8099008369218781
+      }
+    ],
+    "held_out": {
+      "median_abs": 0.16636801539493706,
+      "p90_abs": 0.32784576438974017,
+      "max_abs": 0.4298597453713431,
+      "bias": -0.025997342182705552,
+      "uncalibrated": {
+        "median_abs": 0.7769179365903742,
+        "p90_abs": 0.8205467562278947,
+        "max_abs": 0.8231607138700493,
+        "bias": -0.7769179365903742
+      },
+      "points": [
+        {
+          "id": "pairing-50100",
+          "source": "https://github.com/luxujing0/lamport/blob/f043ab39c5859fc64aecf5753c4aebef03a4e7df/experiments/rtx5060_pairing/training.jsonl#L1",
+          "model": "qwen3-0.6b-base",
+          "metric": "tpot",
+          "published": 0.027037633571427206,
+          "predicted": 0.020180334858883903,
+          "uncalibrated": 0.004820008774400066,
+          "error": -0.2536205209833877,
+          "error_uncalibrated": -0.8217296361507854
+        },
+        {
+          "id": "pairing-50109",
+          "source": "https://github.com/luxujing0/lamport/blob/f043ab39c5859fc64aecf5753c4aebef03a4e7df/experiments/rtx5060_pairing/training.jsonl#L10",
+          "model": "qwen3-0.6b-base",
+          "metric": "tpot",
+          "published": 0.023276299867724465,
+          "predicted": 0.019308587721394977,
+          "uncalibrated": 0.004469169052722122,
+          "error": -0.17046146375830218,
+          "error_uncalibrated": -0.8079948669625454
+        },
+        {
+          "id": "pairing-50110",
+          "source": "https://github.com/luxujing0/lamport/blob/f043ab39c5859fc64aecf5753c4aebef03a4e7df/experiments/rtx5060_pairing/training.jsonl#L11",
+          "model": "qwen3-0.6b-base",
+          "metric": "tpot",
+          "published": 0.020456052777778913,
+          "predicted": 0.027240460841038774,
+          "uncalibrated": 0.007355326226151881,
+          "error": 0.33165773167292856,
+          "error_uncalibrated": -0.6404327703856016
+        },
+        {
+          "id": "pairing-50111",
+          "source": "https://github.com/luxujing0/lamport/blob/f043ab39c5859fc64aecf5753c4aebef03a4e7df/experiments/rtx5060_pairing/training.jsonl#L12",
+          "model": "qwen3-0.6b-base",
+          "metric": "tpot",
+          "published": 0.022123322857142406,
+          "predicted": 0.018533270219199944,
+          "uncalibrated": 0.004205625159649857,
+          "error": -0.16227456703157195,
+          "error_uncalibrated": -0.8099008369218781
+        },
+        {
+          "id": "pairing-50101",
+          "source": "https://github.com/luxujing0/lamport/blob/f043ab39c5859fc64aecf5753c4aebef03a4e7df/experiments/rtx5060_pairing/training.jsonl#L2",
+          "model": "qwen3-0.6b-base",
+          "metric": "tpot",
+          "published": 0.0198492213624325,
+          "predicted": 0.025675723270667125,
+          "uncalibrated": 0.007191659533031554,
+          "error": 0.29353805884104434,
+          "error_uncalibrated": -0.6376855594626598
+        },
+        {
+          "id": "pairing-50102",
+          "source": "https://github.com/luxujing0/lamport/blob/f043ab39c5859fc64aecf5753c4aebef03a4e7df/experiments/rtx5060_pairing/training.jsonl#L3",
+          "model": "qwen3-0.6b-base",
+          "metric": "tpot",
+          "published": 0.04162052908730128,
+          "predicted": 0.04624218575224228,
+          "uncalibrated": 0.017164633130296262,
+          "error": 0.11104271777148322,
+          "error_uncalibrated": -0.5875921448693617
+        },
+        {
+          "id": "pairing-50103",
+          "source": "https://github.com/luxujing0/lamport/blob/f043ab39c5859fc64aecf5753c4aebef03a4e7df/experiments/rtx5060_pairing/training.jsonl#L4",
+          "model": "qwen3-0.6b-base",
+          "metric": "tpot",
+          "published": 0.021784536746031695,
+          "predicted": 0.020299662814335716,
+          "uncalibrated": 0.004440225412448968,
+          "error": -0.06816183189970593,
+          "error_uncalibrated": -0.7961753575844203
+        },
+        {
+          "id": "pairing-50104",
+          "source": "https://github.com/luxujing0/lamport/blob/f043ab39c5859fc64aecf5753c4aebef03a4e7df/experiments/rtx5060_pairing/training.jsonl#L5",
+          "model": "qwen3-0.6b-base",
+          "metric": "tpot",
+          "published": 0.022787538492062477,
+          "predicted": 0.017906957691369872,
+          "uncalibrated": 0.004029732039595101,
+          "error": -0.21417762179063982,
+          "error_uncalibrated": -0.8231607138700493
+        },
+        {
+          "id": "pairing-50105",
+          "source": "https://github.com/luxujing0/lamport/blob/f043ab39c5859fc64aecf5753c4aebef03a4e7df/experiments/rtx5060_pairing/training.jsonl#L6",
+          "model": "qwen3-0.6b-base",
+          "metric": "tpot",
+          "published": 0.02141935499999955,
+          "predicted": 0.03062667348631776,
+          "uncalibrated": 0.009499464356586808,
+          "error": 0.4298597453713431,
+          "error_uncalibrated": -0.5565009144025574
+        },
+        {
+          "id": "pairing-50106",
+          "source": "https://github.com/luxujing0/lamport/blob/f043ab39c5859fc64aecf5753c4aebef03a4e7df/experiments/rtx5060_pairing/training.jsonl#L7",
+          "model": "qwen3-0.6b-base",
+          "metric": "tpot",
+          "published": 0.0331485426587289,
+          "predicted": 0.035507176628403164,
+          "uncalibrated": 0.011634276031512004,
+          "error": 0.07115347404430072,
+          "error_uncalibrated": -0.6490260174847118
+        },
+        {
+          "id": "pairing-50107",
+          "source": "https://github.com/luxujing0/lamport/blob/f043ab39c5859fc64aecf5753c4aebef03a4e7df/experiments/rtx5060_pairing/training.jsonl#L8",
+          "model": "qwen3-0.6b-base",
+          "metric": "tpot",
+          "published": 0.018868454761903714,
+          "predicted": 0.01917350385378358,
+          "uncalibrated": 0.004193929388736648,
+          "error": 0.016167147534294823,
+          "error_uncalibrated": -0.77772798876968
+        },
+        {
+          "id": "pairing-50108",
+          "source": "https://github.com/luxujing0/lamport/blob/f043ab39c5859fc64aecf5753c4aebef03a4e7df/experiments/rtx5060_pairing/training.jsonl#L9",
+          "model": "qwen3-0.6b-base",
+          "metric": "tpot",
+          "published": 0.024154868730158256,
+          "predicted": 0.021440030398072803,
+          "uncalibrated": 0.005408084661768058,
+          "error": -0.11239300707504474,
+          "error_uncalibrated": -0.7761078844110685
+        }
+      ]
+    }
+  },
+  "output": "calibrations/public/rtx5060-laptop-host.vllm.calib.yaml",
+  "data_sha256": "2b8f4856f1fb0147cea7f4c7eb9ace5aa99777083f65571dc04a2fa2ae486ab8"
+}

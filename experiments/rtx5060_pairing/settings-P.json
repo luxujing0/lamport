@@ -1,0 +1,73 @@
+{
+  "version": "0.34.0+cu132",
+  "module": "0.34.0",
+  "argv": [
+    "models/qwen3-0.6b-base",
+    "--tensor-parallel-size",
+    "1",
+    "--max-num-seqs",
+    "30",
+    "--max-model-len",
+    "2048",
+    "--dtype",
+    "bfloat16",
+    "--kv-cache-dtype",
+    "bfloat16",
+    "--cpu-offload-gb",
+    "0.82",
+    "--port",
+    "25061",
+    "--host",
+    "127.0.0.1",
+    "--gpu-memory-utilization",
+    "0.60",
+    "--enforce-eager",
+    "--attention-backend",
+    "TRITON_ATTN",
+    "--no-enable-prefix-caching",
+    "--block-size",
+    "16",
+    "--kv-cache-memory-bytes",
+    "3221225472"
+  ],
+  "offload": {
+    "kind": "UVAOffloader",
+    "budget": 880468295,
+    "mapped": true,
+    "pinned": true
+  },
+  "scheduler_config": {
+    "max_num_seqs": 30,
+    "max_num_active_seqs": null,
+    "max_num_batched_tokens": 2048,
+    "max_num_scheduled_tokens": null,
+    "long_prefill_token_threshold": 0,
+    "long_prefill_token_threshold_adaptive": false,
+    "max_num_queued_reqs": null,
+    "max_num_queued_tokens": null,
+    "scheduler_reserve_full_isl": true,
+    "watermark": 0.0,
+    "prefill_schedule_interval": 1,
+    "enable_chunked_prefill": true,
+    "async_scheduling": true,
+    "policy": "fcfs"
+  },
+  "model_config": {
+    "max_model_len": 2048,
+    "dtype": "torch.bfloat16",
+    "enforce_eager": true
+  },
+  "cache_config": {
+    "cache_dtype": "bfloat16",
+    "block_size": 16,
+    "kv_cache_memory_bytes": 3221225472,
+    "gpu_memory_utilization": 0.6,
+    "enable_prefix_caching": false,
+    "num_gpu_blocks_override": null
+  },
+  "parallel_config": {
+    "tensor_parallel_size": 1,
+    "pipeline_parallel_size": 1,
+    "data_parallel_size": 1
+  }
+}
