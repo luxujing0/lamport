@@ -22,10 +22,10 @@ from design import (
     ORDER,
     PILOT,
     checked,
+    checked_policy,
     commands,
     match,
     phases,
-    resident,
     training,
 )
 from forecast import CALIBRATION, points
@@ -33,6 +33,8 @@ from guard import require
 from hardware import BASE, PROFILE, dump, machine
 from inference import analyze
 from lamport import bench, public, serve
+from prediction import forecast
+from tracecodec import decode
 
 DIR = Path(__file__).resolve().parent
 
@@ -112,7 +114,7 @@ def setup(*, rebuild=False):
     ):
         require(ir["provenance"][key] == digest(path), key)
     settings = {arm: read(f"settings-{arm}.json") for arm in launches}
-    cap = resident(read("admission.json"), launches, settings)
+    cap = checked_policy(read("admission.json"), launches, settings)
     require(ir["provenance"]["workload"] == dict(concurrency=cap, mean_context=LIMIT), "plan")
     argv = read("argv.json")
     for arm, launch in launches.items():
@@ -148,6 +150,8 @@ def official(launches):
 
 def replay(*, rebuild=False):
     launches, argv, cap = setup(rebuild=rebuild)
+    calculated = forecast(read("link.json"), read("paths.json"))
+    match(read("prediction.json"), json.loads(json.dumps(calculated)))
     ab = official(launches)
     telemetry = iter(lines(DIR / "telemetry.jsonl"))
     records = iter(lines(DIR / "observations.jsonl"))
@@ -156,7 +160,7 @@ def replay(*, rebuild=False):
     for i, order in enumerate(ORDER, 1):
         pair = {"order": order}
         for j, (position, arm) in enumerate(zip(("first", "second"), order, strict=True), 1):
-            trace = next(telemetry)
+            trace = decode(next(telemetry))
             tag = "primary" + arm.lower() if i == 1 else f"pair{i:02d}{j}"
             require(trace["tag"] == tag, "launch order")
             now = start(trace, argv[arm])
@@ -197,9 +201,16 @@ def replay(*, rebuild=False):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--before", action="store_true", help="check the pre-A/B evidence only")
     parser.add_argument("--refit", action="store_true", help="recalibrate and replan on CPU")
     parser.add_argument("--details", action="store_true", help="also print 90 phase audits")
     args = parser.parse_args()
+    if args.before:
+        _, _, cap = setup(rebuild=args.refit)
+        calculated = forecast(read("link.json"), read("paths.json"))
+        match(read("prediction.json"), json.loads(json.dumps(calculated)))
+        print(json.dumps(dict(slots=cap, predicted_ms=calculated["tpot_delta_ms"]), indent=2))
+        sys.exit(0)
     stats, audit = replay(rebuild=args.refit)
     print(
         json.dumps(
