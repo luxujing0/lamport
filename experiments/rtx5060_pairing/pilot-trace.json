@@ -1,0 +1,1589 @@
+{
+  "tag": "pilot",
+  "utc": "2026-12-28T13:27:11.145133+00:00",
+  "args": [
+    "models/qwen3-0.6b-base",
+    "--tensor-parallel-size",
+    "1",
+    "--max-model-len",
+    "2048",
+    "--dtype",
+    "bfloat16",
+    "--kv-cache-dtype",
+    "bfloat16",
+    "--port",
+    "25061",
+    "--host",
+    "127.0.0.1",
+    "--gpu-memory-utilization",
+    "0.60",
+    "--enforce-eager",
+    "--attention-backend",
+    "TRITON_ATTN",
+    "--no-enable-prefix-caching",
+    "--block-size",
+    "16",
+    "--kv-cache-memory-bytes",
+    "3221225472"
+  ],
+  "device": "0",
+  "before": {
+    "ac": 1,
+    "total_mb": 31865,
+    "free_mb": 14490,
+    "disk_mb": 73036,
+    "gpu_free_mb": 6455.0,
+    "deg_c": 52.34,
+    "core_mhz": 397.0,
+    "mem_mhz": 405.0,
+    "watts": 4.04,
+    "busy": 1.0,
+    "pcie_gen": 1.0,
+    "lanes": 8.0
+  },
+  "samples": [
+    [
+      2.072,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 13860,
+        "disk_mb": 73035,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.34,
+        "core_mhz": 397.0,
+        "mem_mhz": 405.0,
+        "watts": 4.91,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      4.151,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 13650,
+        "disk_mb": 73032,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.34,
+        "core_mhz": 375.0,
+        "mem_mhz": 405.0,
+        "watts": 4.72,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      6.222,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 13561,
+        "disk_mb": 73022,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.34,
+        "core_mhz": 382.0,
+        "mem_mhz": 405.0,
+        "watts": 4.76,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      8.292,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 13379,
+        "disk_mb": 73013,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.38,
+        "core_mhz": 382.0,
+        "mem_mhz": 405.0,
+        "watts": 4.75,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      10.524,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 13346,
+        "disk_mb": 73006,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.41,
+        "core_mhz": 360.0,
+        "mem_mhz": 405.0,
+        "watts": 4.69,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      12.587,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 13297,
+        "disk_mb": 73001,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.41,
+        "core_mhz": 420.0,
+        "mem_mhz": 405.0,
+        "watts": 4.76,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      14.648,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 13757,
+        "disk_mb": 72996,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.41,
+        "core_mhz": 405.0,
+        "mem_mhz": 405.0,
+        "watts": 4.79,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      16.716,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 13626,
+        "disk_mb": 72992,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.44,
+        "core_mhz": 390.0,
+        "mem_mhz": 405.0,
+        "watts": 4.72,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      18.788,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 13638,
+        "disk_mb": 72984,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.41,
+        "core_mhz": 360.0,
+        "mem_mhz": 405.0,
+        "watts": 4.64,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      20.85,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 13436,
+        "disk_mb": 72978,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.44,
+        "core_mhz": 367.0,
+        "mem_mhz": 405.0,
+        "watts": 4.68,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      22.914,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 13305,
+        "disk_mb": 72970,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.47,
+        "core_mhz": 427.0,
+        "mem_mhz": 405.0,
+        "watts": 4.74,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      25.275,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 13230,
+        "disk_mb": 72964,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.47,
+        "core_mhz": 420.0,
+        "mem_mhz": 405.0,
+        "watts": 4.68,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      27.339,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 13975,
+        "disk_mb": 72955,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.5,
+        "core_mhz": 382.0,
+        "mem_mhz": 405.0,
+        "watts": 4.75,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      29.448,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 13757,
+        "disk_mb": 72951,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.5,
+        "core_mhz": 420.0,
+        "mem_mhz": 405.0,
+        "watts": 4.68,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      31.757,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 13650,
+        "disk_mb": 72948,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.47,
+        "core_mhz": 375.0,
+        "mem_mhz": 405.0,
+        "watts": 4.7,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      33.825,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 13335,
+        "disk_mb": 72944,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.53,
+        "core_mhz": 382.0,
+        "mem_mhz": 405.0,
+        "watts": 4.64,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      35.89,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 12964,
+        "disk_mb": 72942,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.56,
+        "core_mhz": 397.0,
+        "mem_mhz": 405.0,
+        "watts": 4.76,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      37.959,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 12805,
+        "disk_mb": 72942,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.53,
+        "core_mhz": 405.0,
+        "mem_mhz": 405.0,
+        "watts": 4.74,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      40.028,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 13370,
+        "disk_mb": 72941,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.53,
+        "core_mhz": 412.0,
+        "mem_mhz": 405.0,
+        "watts": 4.8,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      42.09,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 13298,
+        "disk_mb": 72941,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.59,
+        "core_mhz": 420.0,
+        "mem_mhz": 405.0,
+        "watts": 4.8,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      44.156,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 14072,
+        "disk_mb": 72941,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.56,
+        "core_mhz": 412.0,
+        "mem_mhz": 405.0,
+        "watts": 4.74,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      46.223,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 12669,
+        "disk_mb": 72941,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.62,
+        "core_mhz": 390.0,
+        "mem_mhz": 405.0,
+        "watts": 4.79,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      48.28,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 12494,
+        "disk_mb": 72940,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.62,
+        "core_mhz": 375.0,
+        "mem_mhz": 405.0,
+        "watts": 4.79,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      50.513,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 12982,
+        "disk_mb": 72939,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.59,
+        "core_mhz": 405.0,
+        "mem_mhz": 405.0,
+        "watts": 4.82,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      53.051,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 12799,
+        "disk_mb": 72939,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.66,
+        "core_mhz": 412.0,
+        "mem_mhz": 405.0,
+        "watts": 4.73,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      55.113,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 12657,
+        "disk_mb": 72942,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.66,
+        "core_mhz": 382.0,
+        "mem_mhz": 405.0,
+        "watts": 4.68,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      57.174,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 12427,
+        "disk_mb": 72942,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.66,
+        "core_mhz": 427.0,
+        "mem_mhz": 405.0,
+        "watts": 4.74,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      59.237,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 12372,
+        "disk_mb": 72942,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.66,
+        "core_mhz": 390.0,
+        "mem_mhz": 405.0,
+        "watts": 4.78,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      61.297,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 12280,
+        "disk_mb": 72942,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.69,
+        "core_mhz": 390.0,
+        "mem_mhz": 405.0,
+        "watts": 4.7,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      63.353,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 12263,
+        "disk_mb": 72942,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.69,
+        "core_mhz": 390.0,
+        "mem_mhz": 405.0,
+        "watts": 4.82,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      65.415,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 12774,
+        "disk_mb": 72941,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.66,
+        "core_mhz": 397.0,
+        "mem_mhz": 405.0,
+        "watts": 4.82,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      67.488,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 12622,
+        "disk_mb": 72939,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.69,
+        "core_mhz": 420.0,
+        "mem_mhz": 405.0,
+        "watts": 4.74,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      69.538,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 12443,
+        "disk_mb": 72932,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.69,
+        "core_mhz": 405.0,
+        "mem_mhz": 405.0,
+        "watts": 4.46,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      71.602,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 12294,
+        "disk_mb": 72926,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.72,
+        "core_mhz": 405.0,
+        "mem_mhz": 405.0,
+        "watts": 4.76,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      73.664,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 13180,
+        "disk_mb": 72919,
+        "gpu_free_mb": 6455.0,
+        "deg_c": 52.72,
+        "core_mhz": 427.0,
+        "mem_mhz": 405.0,
+        "watts": 4.79,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      75.731,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 12776,
+        "disk_mb": 72915,
+        "gpu_free_mb": 6331.0,
+        "deg_c": 53.06,
+        "core_mhz": 1845.0,
+        "mem_mhz": 9001.0,
+        "watts": 6.61,
+        "busy": 2.0,
+        "pcie_gen": 4.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      77.793,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 12641,
+        "disk_mb": 72907,
+        "gpu_free_mb": 6211.0,
+        "deg_c": 53.09,
+        "core_mhz": 1762.0,
+        "mem_mhz": 9001.0,
+        "watts": 8.21,
+        "busy": 1.0,
+        "pcie_gen": 4.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      79.855,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 12454,
+        "disk_mb": 72901,
+        "gpu_free_mb": 6211.0,
+        "deg_c": 53.25,
+        "core_mhz": 1800.0,
+        "mem_mhz": 9001.0,
+        "watts": 8.46,
+        "busy": 1.0,
+        "pcie_gen": 4.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      81.91,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 12158,
+        "disk_mb": 72896,
+        "gpu_free_mb": 6229.0,
+        "deg_c": 53.22,
+        "core_mhz": 1650.0,
+        "mem_mhz": 810.0,
+        "watts": 8.02,
+        "busy": 1.0,
+        "pcie_gen": 2.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      83.982,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 12035,
+        "disk_mb": 72889,
+        "gpu_free_mb": 6229.0,
+        "deg_c": 53.0,
+        "core_mhz": 397.0,
+        "mem_mhz": 405.0,
+        "watts": 4.64,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      86.051,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 11977,
+        "disk_mb": 72888,
+        "gpu_free_mb": 6229.0,
+        "deg_c": 52.94,
+        "core_mhz": 405.0,
+        "mem_mhz": 405.0,
+        "watts": 4.68,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      88.113,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 11947,
+        "disk_mb": 72888,
+        "gpu_free_mb": 6229.0,
+        "deg_c": 52.94,
+        "core_mhz": 367.0,
+        "mem_mhz": 405.0,
+        "watts": 4.64,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      90.187,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 11789,
+        "disk_mb": 72872,
+        "gpu_free_mb": 6229.0,
+        "deg_c": 52.97,
+        "core_mhz": 405.0,
+        "mem_mhz": 405.0,
+        "watts": 4.7,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      92.267,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 11599,
+        "disk_mb": 72863,
+        "gpu_free_mb": 6217.0,
+        "deg_c": 52.97,
+        "core_mhz": 412.0,
+        "mem_mhz": 405.0,
+        "watts": 4.97,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      94.331,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 11555,
+        "disk_mb": 72862,
+        "gpu_free_mb": 4701.0,
+        "deg_c": 53.12,
+        "core_mhz": 382.0,
+        "mem_mhz": 9001.0,
+        "watts": 7.4,
+        "busy": 1.0,
+        "pcie_gen": 4.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      96.403,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 12048,
+        "disk_mb": 72859,
+        "gpu_free_mb": 5019.0,
+        "deg_c": 53.53,
+        "core_mhz": 487.0,
+        "mem_mhz": 810.0,
+        "watts": 9.97,
+        "busy": 1.0,
+        "pcie_gen": 2.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      98.48,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 11726,
+        "disk_mb": 72867,
+        "gpu_free_mb": 4687.0,
+        "deg_c": 53.5,
+        "core_mhz": 547.0,
+        "mem_mhz": 9001.0,
+        "watts": 14.06,
+        "busy": 1.0,
+        "pcie_gen": 4.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      100.551,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 11684,
+        "disk_mb": 72866,
+        "gpu_free_mb": 4687.0,
+        "deg_c": 53.47,
+        "core_mhz": 412.0,
+        "mem_mhz": 9001.0,
+        "watts": 7.63,
+        "busy": 1.0,
+        "pcie_gen": 4.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      102.608,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 11555,
+        "disk_mb": 72865,
+        "gpu_free_mb": 4537.0,
+        "deg_c": 53.41,
+        "core_mhz": 427.0,
+        "mem_mhz": 810.0,
+        "watts": 7.34,
+        "busy": 2.0,
+        "pcie_gen": 2.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      104.675,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 11523,
+        "disk_mb": 72864,
+        "gpu_free_mb": 4537.0,
+        "deg_c": 53.38,
+        "core_mhz": 412.0,
+        "mem_mhz": 405.0,
+        "watts": 5.56,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      106.748,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 11448,
+        "disk_mb": 72863,
+        "gpu_free_mb": 4537.0,
+        "deg_c": 53.25,
+        "core_mhz": 382.0,
+        "mem_mhz": 405.0,
+        "watts": 4.77,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      108.826,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 11278,
+        "disk_mb": 72861,
+        "gpu_free_mb": 4537.0,
+        "deg_c": 53.25,
+        "core_mhz": 420.0,
+        "mem_mhz": 405.0,
+        "watts": 4.96,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      110.89,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 11333,
+        "disk_mb": 72860,
+        "gpu_free_mb": 4532.0,
+        "deg_c": 53.44,
+        "core_mhz": 420.0,
+        "mem_mhz": 405.0,
+        "watts": 6.78,
+        "busy": 9.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      112.953,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 11314,
+        "disk_mb": 72857,
+        "gpu_free_mb": 1465.0,
+        "deg_c": 54.12,
+        "core_mhz": 517.0,
+        "mem_mhz": 810.0,
+        "watts": 11.22,
+        "busy": 1.0,
+        "pcie_gen": 2.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      115.02,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 11203,
+        "disk_mb": 72850,
+        "gpu_free_mb": 1465.0,
+        "deg_c": 53.41,
+        "core_mhz": 412.0,
+        "mem_mhz": 405.0,
+        "watts": 4.83,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      117.09,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 11794,
+        "disk_mb": 72841,
+        "gpu_free_mb": 1465.0,
+        "deg_c": 53.34,
+        "core_mhz": 405.0,
+        "mem_mhz": 405.0,
+        "watts": 4.83,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      119.159,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 11675,
+        "disk_mb": 72833,
+        "gpu_free_mb": 1465.0,
+        "deg_c": 53.28,
+        "core_mhz": 390.0,
+        "mem_mhz": 405.0,
+        "watts": 4.74,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      121.219,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 11546,
+        "disk_mb": 72828,
+        "gpu_free_mb": 1461.0,
+        "deg_c": 53.28,
+        "core_mhz": 412.0,
+        "mem_mhz": 405.0,
+        "watts": 4.86,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      123.277,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 11286,
+        "disk_mb": 72827,
+        "gpu_free_mb": 1461.0,
+        "deg_c": 53.53,
+        "core_mhz": 480.0,
+        "mem_mhz": 9001.0,
+        "watts": 7.48,
+        "busy": 1.0,
+        "pcie_gen": 4.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      125.35,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 13135,
+        "disk_mb": 72825,
+        "gpu_free_mb": 1461.0,
+        "deg_c": 53.5,
+        "core_mhz": 352.0,
+        "mem_mhz": 810.0,
+        "watts": 7.3,
+        "busy": 1.0,
+        "pcie_gen": 2.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      125.486,
+      "cache",
+      {
+        "block_size": "16",
+        "num_gpu_blocks": "1755",
+        "cache_dtype": "bfloat16",
+        "enable_prefix_caching": "False",
+        "kv_cache_memory_bytes": "3221225472",
+        "gpu_memory_utilization": "0.6",
+        "num_gpu_blocks_override": "None"
+      }
+    ],
+    [
+      125.486,
+      "poll",
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      125.771,
+      "poll",
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      126.029,
+      "poll",
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      126.289,
+      "poll",
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      126.549,
+      "poll",
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      126.807,
+      "poll",
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      127.088,
+      "poll",
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      127.345,
+      "poll",
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      127.417,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 11651,
+        "disk_mb": 72823,
+        "gpu_free_mb": 1459.0,
+        "deg_c": 53.41,
+        "core_mhz": 352.0,
+        "mem_mhz": 405.0,
+        "watts": 6.45,
+        "busy": 1.0,
+        "pcie_gen": 1.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      127.622,
+      "poll",
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      127.88,
+      "poll",
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      128.137,
+      "poll",
+      [
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      128.397,
+      "poll",
+      [
+        2.0,
+        0.0,
+        0.004561003420752607,
+        0.0,
+        57.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      128.656,
+      "poll",
+      [
+        2.0,
+        0.0,
+        0.004561003420752607,
+        0.0,
+        57.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      128.914,
+      "poll",
+      [
+        2.0,
+        0.0,
+        0.004561003420752607,
+        0.0,
+        57.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      129.172,
+      "poll",
+      [
+        2.0,
+        0.0,
+        0.004561003420752607,
+        0.0,
+        57.0,
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      129.43,
+      "poll",
+      [
+        2.0,
+        0.0,
+        0.004561003420752607,
+        0.0,
+        114.0,
+        5.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      129.475,
+      "gpu",
+      {
+        "ac": 1,
+        "total_mb": 31865,
+        "free_mb": 11408,
+        "disk_mb": 72822,
+        "gpu_free_mb": 1459.0,
+        "deg_c": 53.47,
+        "core_mhz": 510.0,
+        "mem_mhz": 810.0,
+        "watts": 25.28,
+        "busy": 99.0,
+        "pcie_gen": 4.0,
+        "lanes": 8.0
+      }
+    ],
+    [
+      129.689,
+      "poll",
+      [
+        2.0,
+        0.0,
+        0.005701254275940704,
+        0.0,
+        114.0,
+        23.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      129.947,
+      "poll",
+      [
+        2.0,
+        0.0,
+        0.005701254275940704,
+        0.0,
+        114.0,
+        23.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      130.206,
+      "poll",
+      [
+        2.0,
+        0.0,
+        0.005701254275940704,
+        0.0,
+        114.0,
+        23.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      130.465,
+      "poll",
+      [
+        2.0,
+        0.0,
+        0.005701254275940704,
+        0.0,
+        114.0,
+        23.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      130.725,
+      "poll",
+      [
+        2.0,
+        0.0,
+        0.005701254275940704,
+        2.0,
+        228.0,
+        48.0,
+        0.0,
+        2.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      130.982,
+      "poll",
+      [
+        2.0,
+        0.0,
+        0.005701254275940704,
+        4.0,
+        342.0,
+        72.0,
+        0.0,
+        4.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ],
+    [
+      131.261,
+      "poll",
+      [
+        2.0,
+        0.0,
+        0.005701254275940704,
+        6.0,
+        456.0,
+        101.0,
+        0.0,
+        6.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ]
+    ]
+  ]
+}

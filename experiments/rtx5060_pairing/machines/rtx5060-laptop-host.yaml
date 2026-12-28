@@ -1,0 +1,94 @@
+{
+  "schema": "machine-v1",
+  "name": "rtx5060-laptop-host",
+  "description": "One RTX 5060 Laptop GPU. BF16 and a 2 GiB host weights allowance.",
+  "cost_kind": "layerwise",
+  "device_count": 1,
+  "device": {
+    "paths": [
+      {
+        "id": "local",
+        "read_bytes_per_s": 357620000000,
+        "source": {
+          "ref": "experiments/rtx5060_laptop_bf16/raw/run-*.json, read-512. Logical input bytes of a 512 MiB FP32 sum per CUDA-event second. Median of five process medians.",
+          "confidence": "measured"
+        }
+      },
+      {
+        "id": "pcie",
+        "read_bytes_per_s": 14437044056,
+        "source": {
+          "ref": "experiments/rtx5060_pairing/link.json, median of five pinned 128 MiB host-to-device bulk copy rates. Optimistic proxy for offload reads.",
+          "confidence": "measured"
+        }
+      }
+    ],
+    "tiers": [
+      {
+        "name": "vram",
+        "kind": "gddr",
+        "path": "local",
+        "capacity_bytes": 8518369280,
+        "kv_formats": [
+          "bf16"
+        ],
+        "uses": [
+          "weights",
+          "kv",
+          "scratch"
+        ],
+        "source": {
+          "ref": "experiments/rtx5060_laptop_bf16/raw/run-*.json, host.property_bytes and host.cuda_total_bytes. Total CUDA-visible bytes. Check mem_get_info for the current free bytes before planning. See experiments/rtx5060_laptop_bf16/free/ for five later snapshots with the display active.",
+          "confidence": "measured"
+        }
+      },
+      {
+        "name": "host",
+        "path": "pcie",
+        "kind": "host",
+        "capacity_bytes": 2147483648,
+        "uses": [
+          "weights"
+        ],
+        "source": {
+          "ref": "2 GiB operator allocation. See available physical RAM before capture in experiments/rtx5060_pairing/link.json.",
+          "confidence": "assumed"
+        }
+      }
+    ],
+    "compute": {
+      "peak_flops_per_s": {
+        "bf16": 32151800000000
+      },
+      "efficiency": {
+        "decode": 0.76354,
+        "prefill": 0.94316,
+        "attention": 0.76335
+      },
+      "source": {
+        "ref": "experiments/rtx5060_laptop_bf16/replay.py and raw/run-*.json. Median of each process's fastest sustained dense BF16 square GEMM. Separate 128- and 1024-row projection sweeps and useful causal GQA FLOPs per second divided by that rate.",
+        "confidence": "measured"
+      }
+    }
+  },
+  "topology": [
+    {
+      "level": "node",
+      "devices": 1,
+      "bytes_per_s": 0,
+      "hop_ns": 0,
+      "source": {
+        "ref": "experiments/rtx5060_laptop_bf16/raw/run-*.json, host.count. One visible CUDA device, no inter-device traffic or hops in this allocation.",
+        "confidence": "measured"
+      }
+    }
+  ],
+  "capabilities": {
+    "hal_level": 0,
+    "decode_from_host": true
+  },
+  "source": {
+    "ref": "machines/rtx5060-laptop-bf16-1.yaml for local memory and BF16, plus experiments/rtx5060_pairing/link.json. The host tier models vLLM weight offload. No KV offload or measured UVA rate.",
+    "confidence": "assumed"
+  }
+}
